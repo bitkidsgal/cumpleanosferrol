@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BitKids: La Nueva Generación de Cumpleaños en Ferrol</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        .header-bg {
+            background-color: #03045E;
+        }
+        .card-bg {
+            background-color: #ffffff;
+        }
+        .accent-bg {
+            background-color: #0077B6;
+        }
+        .highlight-text {
+            color: #00B4D8;
+        }
+    </style>
+</head>
+<body class="bg-[#CAF0F8]">
+
+    <header class="header-bg text-white text-center p-8 shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-black mb-2">Eleva su Próximo Cumpleaños a Otro Nivel</h1>
+        <p class="text-xl md:text-2xl font-light">Una celebración inolvidable donde la diversión y la tecnología se encuentran.</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="concepto" class="my-12">
+            <div class="card-bg rounded-xl shadow-2xl p-8 max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-[#03045E] mb-4">Más Allá del Parque de Bolas</h2>
+                <p class="text-lg text-gray-700 mb-6">Imagina una fiesta donde tu hijo/a y sus amigos no son solo invitados, sino protagonistas de una aventura. Creamos experiencias que inspiran, retan y despiertan mentes curiosas, convirtiendo un día especial en un recuerdo memorable y educativo.</p>
+                <div class="border-t-2 border-dashed border-[#90E0EF] my-6"></div>
+                <p class="text-xl font-semibold text-[#0077B6]">La Celebración Inteligente que Estás Buscando en Ferrol.</p>
+            </div>
+        </section>
+
+        <section id="misiones" class="my-12">
+            <h2 class="text-3xl font-bold text-center text-[#03045E] mb-8">Nuestras Misiones de Cumpleaños</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-bg rounded-xl shadow-lg p-6 text-center transform hover:-translate-y-2 transition-transform duration-300">
+                    <div class="text-6xl mb-4">🤖</div>
+                    <h3 class="text-2xl font-bold text-[#0077B6] mb-2">Misión Robótica</h3>
+                    <p class="text-gray-600">Los participantes ensamblan y codifican robots LEGO® para cumplir objetivos específicos. Una inmersión total en el mundo de la ingeniería y la programación.</p>
+                </div>
+                <div class="card-bg rounded-xl shadow-lg p-6 text-center transform hover:-translate-y-2 transition-transform duration-300">
+                    <div class="text-6xl mb-4">🎮</div>
+                    <h3 class="text-2xl font-bold text-[#0077B6] mb-2">Misión Game Dev</h3>
+                    <p class="text-gray-600">Pasan de ser jugadores a creadores. Usando Scratch, diseñan y programan su propio videojuego, dando vida a sus ideas en la pantalla.</p>
+                </div>
+                <div class="card-bg rounded-xl shadow-lg p-6 text-center transform hover:-translate-y-2 transition-transform duration-300 md:col-span-2 lg:col-span-1">
+                    <div class="text-6xl mb-4">🧩</div>
+                    <h3 class="text-2xl font-bold text-[#0077B6] mb-2">Misión Enigma</h3>
+                    <p class="text-gray-600">Un desafío digital contrarreloj donde la lógica, la comunicación y el trabajo en equipo son cruciales para descifrar el misterio y lograr la victoria.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="datos" class="my-16">
+            <div class="card-bg rounded-xl shadow-2xl p-8 max-w-4xl mx-auto">
+                 <h2 class="text-3xl font-bold text-center text-[#03045E] mb-4">El Pulso de la Diversión: ¿Qué Misión Eligen Más?</h2>
+                 <p class="text-center text-gray-700 mb-8">Cada aventura es única, pero los datos nos muestran una clara tendencia. La construcción y programación de robots es la misión estrella entre nuestros jóvenes exploradores.</p>
+                 <div class="chart-container">
+                    <canvas id="misionChart"></canvas>
+                 </div>
+            </div>
+        </section>
+
+        <section id="pack" class="my-12">
+             <h2 class="text-3xl font-bold text-center text-[#03045E] mb-8">Tu Pack de Celebración sin Complicaciones</h2>
+             <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                <ul class="space-y-4 text-lg text-gray-800">
+                    <li class="flex items-center p-3 bg-slate-50 rounded-md"><span class="text-2xl mr-4">⏱️</span> <strong>120 minutos de pura aventura</strong> temática con un monitor experto.</li>
+                    <li class="flex items-center p-3 bg-slate-50 rounded-md"><span class="text-2xl mr-4">💻</span> <strong>Todo el equipo tecnológico</strong> y materiales incluidos para cada participante.</li>
+                    <li class="flex items-center p-3 bg-slate-50 rounded-md"><span class="text-2xl mr-4">🎉</span> <strong>Invitaciones digitales</strong> personalizadas para que no se pierda nadie.</li>
+                    <li class="flex items-center p-3 bg-slate-50 rounded-md"><span class="text-2xl mr-4">🎂</span> Disponibilidad de un <strong>espacio para la merienda</strong> y el momento de la tarta.</li>
+                    <li class="flex items-center p-3 bg-slate-50 rounded-md"><span class="text-2xl mr-4">🏆</span> Un <strong>obsequio especial</strong> para el/la anfitrión/a como recuerdo de su gran día.</li>
+                </ul>
+             </div>
+        </section>
+
+        <section id="diferencia" class="my-16">
+            <h2 class="text-3xl font-bold text-center text-[#03045E] mb-8">La Diferencia BitKids: Beneficios Reales</h2>
+            <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="accent-bg text-white rounded-lg shadow-lg p-6">
+                    <h3 class="font-bold text-xl mb-2">✅ Impacto Memorable</h3>
+                    <p>Creamos una experiencia tan novedosa y divertida que se convierte en el tema de conversación del patio del colegio.</p>
+                </div>
+                 <div class="accent-bg text-white rounded-lg shadow-lg p-6">
+                    <h3 class="font-bold text-xl mb-2">✅ Desarrollo de Habilidades</h3>
+                    <p>Mientras juegan, potencian la resolución de problemas, el pensamiento crítico y la colaboración en equipo.</p>
+                </div>
+                 <div class="accent-bg text-white rounded-lg shadow-lg p-6">
+                    <h3 class="font-bold text-xl mb-2">✅ Atención Personalizada</h3>
+                    <p>Los grupos reducidos aseguran que cada niño/a sea protagonista y aproveche al máximo la actividad.</p>
+                </div>
+                 <div class="accent-bg text-white rounded-lg shadow-lg p-6">
+                    <h3 class="font-bold text-xl mb-2">✅ Tranquilidad para Ti</h3>
+                    <p>Nos encargamos de la organización y la dinamización. Tu única misión es disfrutar viendo a tu hijo/a feliz.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="header-bg text-white mt-12 p-10 text-center">
+        <h2 class="text-3xl font-bold mb-4">Asegura una Fecha para su Día Más Especial</h2>
+        <p class="mb-6 text-lg text-[#CAF0F8]">Contacta con nosotros para consultar disponibilidad y reservar la próxima gran aventura de tu hijo/a.</p>
+        <a href="https://bitkids.es/cumpleanos-en-ferrol-robotica-programacion-y-escape-room-para-un-dia-inolvidable/" target="_blank" class="bg-[#00B4D8] text-[#03045E] font-bold py-3 px-8 rounded-full text-lg hover:bg-white transition-colors duration-300 shadow-lg">CONSULTAR DISPONIBILIDAD</a>
+        <div class="mt-8 text-sm text-[#90E0EF]">
+            <p>BitKids Ferrol | La vanguardia en celebraciones infantiles</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const ctx = document.getElementById('misionChart').getContext('2d');
+            const misionChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Misión Robótica', 'Misión Enigma', 'Misión Game Dev'],
+                    datasets: [{
+                        label: 'Popularidad de Misiones',
+                        data: [45, 35, 20],
+                        backgroundColor: [
+                            '#0077B6',
+                            '#90E0EF',
+                            '#00B4D8'
+                        ],
+                        borderColor: '#ffffff',
+                        borderWidth: 4,
+                        hoverOffset: 10
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: '#03045E',
+                                font: {
+                                    size: 14,
+                                    family: "'Roboto', sans-serif"
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    if (Array.isArray(label)) {
+                                      return label.join(' ');
+                                    } else {
+                                      return label;
+                                    }
+                                }
+                            },
+                            bodyFont: {
+                                size: 14,
+                                family: "'Roboto', sans-serif"
+                            },
+                            titleFont: {
+                                size: 16,
+                                family: "'Roboto', sans-serif"
+                            },
+                            padding: 12,
+                            cornerRadius: 8,
+                            displayColors: false,
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
